@@ -4,8 +4,11 @@ This project represents a complete, industry standard, end-to-end data analytics
 This project is perfect for:
 
 📊 Data Analyst aspirants who want to build a strong Portfolio Project for interviews and LinkedIn
+
 📚 Anyone learning Python, SQL, and Power BI
+
 💼 Professionals preparing for interviews in Data Analytics, Data Science or Product Analytics roles
+
 📌 Project Overview
 The goal of this project is to simulate a corporate-grade end-to-end data analytics workflow, demonstrating the ability to translate raw data into strategic business intelligence by:
 
@@ -18,6 +21,9 @@ The goal of this project is to simulate a corporate-grade end-to-end data analyt
 ✅ Report and Presentation: Write a clear project report summarizing your key findings and business recommendations. Prepare a presentation that visually communicates insights and actionable recommendations to stakeholders.
 
 Project Workflow
+
+<img width="4872" height="2656" alt="image" src="https://github.com/user-attachments/assets/39040bb7-ab67-4016-a179-992d168ac97e" />
+
 
 🛠️ How to Use This Project
 Clone the repository
