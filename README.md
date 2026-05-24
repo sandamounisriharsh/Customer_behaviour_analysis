@@ -57,6 +57,9 @@ Open customer_behavior_dashboard.pbix
 
 Create interactive dashboard in Power BI
 
+<img width="1116" height="627" alt="image" src="https://github.com/user-attachments/assets/020df501-7a9b-4381-b5cf-3d92957d7359" />
+
+
 Create Project Report and Presentation
 
 Create project report
